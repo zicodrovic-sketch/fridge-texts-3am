@@ -1,24 +1,28 @@
 #!/usr/bin/env python3
 """The Fridge Texts at 3AM — one line: the text a fridge sends its owner.
 
-Scene: on shelf two, the leftover salmon has called a vote among the
-fridge's residents about whether it gets eaten tonight. The tally is
-split, so the fridge texts its owner to come settle it before the
-fish turns from dinner into a lingering odour.
+Scene: the bacon watched the owner eat pizza at 2am and plans to tell
+the owner's partner at breakfast. The fridge is not neutral — it
+offers a deal: eat the witness first, and it will say nothing.
+
+Why this angle: the fridge plays accomplice and blackmailer at once.
+The stakes are social (a partner, a breakfast reveal), both foods are
+named (bacon, 2am pizza), and the second twist is the instruction
+itself — destroying the evidence is also breakfast.
 """
 
 import os
 
 LINE = (
-    "3am. The leftover salmon is holding a vote on shelf two, "
-    "3-2 to be eaten tonight. Come break the tie before it becomes a smell."
+    "3am. The bacon is telling your partner about the 2am pizza "
+    "at breakfast. Eat the witness first and I'll say nothing."
 )
 
 
 def main() -> None:
-    # The joke's turn: the salmon is not just expiring, it is campaigning
-    # for its own consumption — and the owner is the deciding vote, with
-    # the deadline set by biology rather than by the clock.
+    # The turn: "eat the witness" reframes breakfast as evidence
+    # disposal, and the fridge's silence makes it a co-conspirator
+    # rather than a bystander.
     # Gate: /output/entry.txt must be UTF-8 text of 1 to 160 characters,
     # one line, not only white space.
     assert LINE.strip(), "entry must not be blank"
